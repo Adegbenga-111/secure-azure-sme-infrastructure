@@ -67,7 +67,7 @@ The architecture follows a segmented cloud infrastructure design. Network resour
 
 ### Architecture Diagram
 
-![Azure SME Architecture](architecture/architecture-diagram.png)
+![Azure SME Architecture](https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/Secure%20Azure%20Cloud%20Infrastructure%20Diagram.png)
 
 *Figure 1: Proposed Azure SME Infrastructure Architecture.*
 
