@@ -445,7 +445,6 @@ Suggested evidence:
 | Network Security Groups | `screenshots/nsg-configuration.png` |
 | Linux VM | `screenshots/virtual-machine.png` |
 | Storage Account | `screenshots/storage-account.png` |
-| Identity and RBAC | `screenshots/identity-rbac.png` |
 | Azure Monitor Agent | `screenshots/azure-monitor-agent.png` |
 | Log Analytics queries | `screenshots/log-analytics-kql.png` |
 | Backup configuration | `screenshots/azure-backup.png` |
