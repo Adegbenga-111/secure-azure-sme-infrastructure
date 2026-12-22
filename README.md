@@ -440,15 +440,15 @@ Suggested evidence:
 
 | Evidence | Suggested file |
 |---|---|
-| Azure Resource Group | `[https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/RG.png]` |
-| Virtual Network and subnets | `screenshots/virtual-network.png` |
-| Network Security Groups | `screenshots/nsg-configuration.png` |
-| Linux VM | `screenshots/virtual-machine.png` |
-| Storage Account | `screenshots/storage-account.png` |
-| Azure Monitor Agent | `screenshots/azure-monitor-agent.png` |
-| Log Analytics queries | `screenshots/log-analytics-kql.png` |
-| Backup configuration | `screenshots/azure-backup.png` |
-| Recovery points | `screenshots/recovery-points.png` |
+| Azure Resource Group | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/RG.png |
+| Virtual Network and subnets | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/vnet.png |
+| Network Security Groups | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/nsg.png |
+| Linux VM | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/vm.png |
+| Storage Account | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/storage%20account.png |
+| Azure Monitor Agent | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/montoring%20agent.png |
+| Log Analytics  | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/LAW.png |
+| Backup configuration | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/Backup.png |
+| Recovery points | https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/R-vault.png |
 
 ## 20. Repository Structure
 
