@@ -440,7 +440,7 @@ Suggested evidence:
 
 | Evidence | Suggested file |
 |---|---|
-| Azure Resource Group | `screenshots/resource-group.png` |
+| Azure Resource Group | `[https://github.com/Adegbenga-111/secure-azure-sme-infrastructure/blob/main/RG.png]` |
 | Virtual Network and subnets | `screenshots/virtual-network.png` |
 | Network Security Groups | `screenshots/nsg-configuration.png` |
 | Linux VM | `screenshots/virtual-machine.png` |
